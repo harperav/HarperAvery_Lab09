@@ -1,0 +1,84 @@
+Wireframe Design
+Home
+Introduction
+Design Persona
+Ideation Process
+Mental Model
+Storyboard
+Wireframes
+09:52 AM
+Today's Plan
+Breakfast: 
+Food Item 1 
+Calories: xxx
+Lunch:
+Food Item 2
+Calories: xxx
+Dinner:
+Food Item 3
+Calories: xxx
+Meal Plan
+09:52 AM
+FlexFit
+3 new posts
+1200
+Calories Calculated
+Student Name
+Plans 
+Created: 2
+Plans 
+Available: 10
+3 new posts
+5 ingredients
+Meal 
+requirements
+See list
+2230 cal
+Total calorie 
+consumption
+140 bpm
+FlexFit
+Student Name
+Rank 3
+Session 7
+4 friends cheering
+1:23:07
+Heart Rate
+Exercise 
+0:19:01
+Time elapsed 
+to goal
+Meal Plan
+Meal Plan landing page
+09:52 AM
+Post-workout landing page 
+FlexFit
+login
+09:52 AM
+3 new posts
+studentname23
+Exercise elapsed time
+FlexFit
+4 friends cheering
+your post
+2:00:00
+Today, I reached my personal goal!
+Cheered by studentname30, studentname40,
+see more...
+Student's landing page for 
+their most recent posts.
+09:52 AM
+Schedule Weekly Workout
+Select a Date
+Ma
+202
+S M T W T F S
+1
+2 3 4 5 6 7
+8 9 10 11 12 13 14
+15 16 17 18 19 20 21
+22 23 24 25 26 27 28
+29 30 31 1 2 3 4
+Select Today
+Login screen
+Calendar view of schedule
